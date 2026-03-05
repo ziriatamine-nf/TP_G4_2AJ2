@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-echo "Statut : OK"
+echo "Bienvenue dans le TP Git !"
